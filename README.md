@@ -3,7 +3,7 @@ Estudante de Análise e Desenvolvimento de Sistemas.
 
  <div>
    <a href="https://github.com/Gusta-Odas">
-   <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Gusta-Odas&show_icons=true&theme=purple&include_all_commits=true&count_private=true"/>
+   <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Gusta-Odas&show_icons=true&theme=rose&include_all_commits=true&count_private=true"/>
    <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gusta-Odas&layout=compact&langs_count=6&theme=rose"/>
 </div>
     
